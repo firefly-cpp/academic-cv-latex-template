@@ -118,6 +118,7 @@
 \newcommand{\githublink}[2]{\mbox{\href{#1}{\cvicon{github}\enspace #2}}}
 \newcommand{\codeberglink}[2]{\mbox{\href{#1}{\cvicon{code}\enspace #2}}}
 \newcommand{\linkedinlink}[2]{\mbox{\href{#1}{\cvicon{linkedin}\enspace #2}}}
+\newcommand{\scholar}[2]{\mbox{\href{#1}{\cvicon{graduation-cap}\enspace #2}}}
 \newcommand{\locationtext}[1]{\mbox{\cvicon{map-marker-alt}\enspace #1}}
 
 \definecolor{orcidlogocol}{HTML}{A6CE39}
